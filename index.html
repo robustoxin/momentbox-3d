@@ -140,7 +140,7 @@ html,body{margin:0;overflow:hidden;background:#e9e6df}canvas{touch-action:none;d
 <div class="g">Time</div><span id="t"></span>
 <div class="g">Door / seat</div><span id="d"></span>
 <div class="g">Start from</div><span id="v"></span>
-<p>Drag to rotate · right-drag to move · scroll to zoom</p></div>
+</div>
 <script>
 (function(){const q=new URLSearchParams(location.search);
 function link(el,label,ch){const p=new URLSearchParams(q);let on=true;for(const k in ch){if(ch[k]===null){if(p.has(k))on=false;p.delete(k);}else{if(p.get(k)!==ch[k])on=false;p.set(k,ch[k]);}}
